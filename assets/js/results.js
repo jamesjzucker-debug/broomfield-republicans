@@ -1,4 +1,5 @@
-// Election night results board. Reads assets/data/results.json (same origin) and polls it every 60 seconds.
+// 2026 results board. Reads assets/data/results.json once on page load. Automatic updates were turned off Nov 9 2026;
+// results.json and turnout.json are now edited by hand (set "winner": true on a choice when a race is called).
 // The JSON is built from the official Clarity feeds (CO SOS 127407, Broomfield 127416) by tools/election-night/build_results_json.py.
 (function () {
   var URL_JSON = 'assets/data/results.json';
@@ -70,7 +71,7 @@
     var t = turnout && turnout.county;
     if (!t || !t.registered_voters || !t.ballots_cast) { turnoutBox.hidden = true; return; }
     var when = t.last_modified ? new Date(t.last_modified) : null;
-    var asof = when && !isNaN(when) ? ' As of the ' + when.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Denver' }) + ' MT Broomfield count.' : '';
+    var asof = when && !isNaN(when) ? ' As of the ' + when.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/Denver' }) + ' MT Broomfield count.' : '';
     turnoutBox.innerHTML = '<span class="er-turnout__label">Broomfield turnout</span>' +
       '<span class="er-turnout__big">' + pct(100 * t.ballots_cast / t.registered_voters) + '</span>' +
       '<span class="er-turnout__text"><b>' + fmt(t.ballots_cast) + '</b> ballots counted out of <b>' + fmt(t.registered_voters) + '</b> registered voters.' + asof + '</span>';
@@ -87,8 +88,8 @@
     var counted = d.total > 0;
     var status = '', cls = '';
     if (counted) {
-      var passing = yes.votes > no.votes;
       var decided = yes.winner || no.winner;
+      var passing = decided ? !!yes.winner : yes.votes > no.votes;
       status = decided ? (yes.winner ? 'Passed' : 'Failed') : (yes.votes === no.votes ? 'Tied' : (passing ? 'Passing' : 'Failing'));
       if (c.pick) {
         var good = (c.pick === 'Yes') === passing;
@@ -122,11 +123,12 @@
     if (!any) {
       headline.textContent = Date.now() < POLLS_CLOSE ? 'Polls close at 7:00 PM. Still in line? Stay in line, you can still vote.' : 'Polls are closed. Waiting on the first official results.';
     } else {
-      headline.textContent = 'Results are coming in';
+      var calledCount = last.contests.filter(function (c) { var d = c.state || c.county; return d && d.choices.some(function (x) { return x.winner; }); }).length;
+      headline.textContent = calledCount ? calledCount + ' of ' + last.contests.length + ' contests have been called' : 'Unofficial results';
     }
     var lm = any && last.sources && last.sources[scope === 'county' ? 'county' : 'state'];
     var when = lm && lm.last_modified ? new Date(lm.last_modified) : null;
-    updated.textContent = when && !isNaN(when) ? ' Official count last updated ' + when.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Denver' }) + ' MT.' : '';
+    updated.textContent = when && !isNaN(when) ? ' Numbers from the official count as of ' + when.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/Denver' }) + ' MT. Unofficial until certified.' : '';
   }
 
   function load() {
@@ -134,7 +136,7 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { last = j; render(); })
       .catch(function () {
-        if (!last) { headline.textContent = 'Live numbers are not loading right now. Use the official results links below.'; }
+        if (!last) { headline.textContent = 'Results are not loading right now. Use the official results links below.'; }
       });
     fetch(URL_TURNOUT + '?t=' + Date.now(), { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -155,5 +157,4 @@
   });
 
   load();
-  setInterval(load, 60000);
 })();

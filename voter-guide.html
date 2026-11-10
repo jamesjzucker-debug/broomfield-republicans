@@ -3,11 +3,6 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<script>
-  /* Election night: after polls close (7 PM MT, Nov 3 2026) this guide hands off to the live results page.
-     Add ?guide=1 to the URL to view the guide anyway. Remove this block after the election. */
-  (function(){ if (Date.now() >= Date.parse('2026-11-03T19:00:00-07:00') && !/[?&]guide=1/.test(location.search)) location.replace('/results'); })();
-</script>
 <title>2026 Voter Guide &middot; Broomfield County Republicans</title>
 <meta name="description" content="The Broomfield County Republicans 2026 voter guide. Our Republican nominees and our recommendations on every statewide and Broomfield ballot measure for the November 3, 2026 election." />
 <link rel="canonical" href="https://broomfieldrepublicans.org/voter-guide" />
@@ -77,6 +72,8 @@ ul.list li{position:relative;padding-left:13px;font-size:12.6px;font-weight:700;
 ul.list li::before{content:"";position:absolute;left:0;top:6px;width:5px;height:5px;border-radius:50%;background:var(--ink)}
 ul.list li .who{color:var(--navy);font-weight:800}
 ul.list li .who.red{color:var(--red)}
+.call{display:inline-block;margin-left:5px;padding:1px 5px 0;border:1.5px solid var(--navy);border-radius:3px;font:800 9px/1.3 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);vertical-align:1px;white-space:nowrap}
+.results-note{font-size:11px;font-weight:700;color:var(--navy);text-align:center;margin:-4px 0 8px}
 
 ul.measures li{font-size:11.6px;font-weight:600;margin-bottom:3.5px;line-height:1.25}
 ul.measures li b{font-weight:800}
@@ -157,6 +154,7 @@ ul.measures.no li b{color:var(--no)}
   </header>
 
   <div class="banner">2026 Official Voter Guide</div>
+  <p class="results-note">Updated Nov. 9: races that have been called are marked with the result. Counting continues through Nov. 12, and results are unofficial until certified.</p>
 
   <div class="cols">
 
@@ -164,24 +162,24 @@ ul.measures.no li b{color:var(--no)}
     <section>
       <h2 class="bar">Federal</h2>
       <ul class="list">
-        <li>U.S. Senate: <span class="who">Mark Baisley</span></li>
-        <li>U.S. House, District 7: <span class="who">Tim Bennett</span></li>
+        <li>U.S. Senate: <span class="who">Mark Baisley</span> <span class="call">Lost</span></li>
+        <li>U.S. House, District 7: <span class="who">Tim Bennett</span> <span class="call">Lost</span></li>
       </ul>
 
       <h2 class="bar">Statewide</h2>
       <ul class="list">
-        <li>Governor / Lt. Governor: <span class="who">Victor Marx / George Washington Markert</span></li>
-        <li>Secretary of State: <span class="who">James Wiley</span></li>
-        <li>State Treasurer: <span class="who">Kevin Grantham</span></li>
-        <li>Attorney General: <span class="who">Michael J. Allen</span></li>
+        <li>Governor / Lt. Governor: <span class="who">Victor Marx / George Washington Markert</span> <span class="call">Lost</span></li>
+        <li>Secretary of State: <span class="who">James Wiley</span> <span class="call">Lost</span></li>
+        <li>State Treasurer: <span class="who">Kevin Grantham</span> <span class="call">Lost</span></li>
+        <li>Attorney General: <span class="who">Michael J. Allen</span> <span class="call">Lost</span></li>
         <li>State Board of Education, District 7: <span class="who">Steve Barton</span></li>
         <li>CU Board of Regents, District 7: <span class="who">Paul Mueller</span></li>
       </ul>
 
       <h2 class="bar">Colorado Legislature</h2>
       <ul class="list">
-        <li>State Senate District 25: <span class="who">Paul Kohlhoff</span></li>
-        <li>State House District 33: <span class="who">Nate Jorgensen</span></li>
+        <li>State Senate District 25: <span class="who">Paul Kohlhoff</span> <span class="call">Lost</span></li>
+        <li>State House District 33: <span class="who">Nate Jorgensen</span> <span class="call">Lost</span></li>
       </ul>
 
       <h2 class="bar">Justices &amp; Judges</h2>
@@ -203,24 +201,24 @@ ul.measures.no li b{color:var(--no)}
     <section>
       <h2 class="bar bar--yes">Vote Yes</h2>
       <ul class="list measures yes">
-        <li><b>Amendment 81:</b> Police notify federal immigration authorities about certain criminal suspects</li>
-        <li><b>Amendment 82:</b> Constitutional right to buy and sell natural gas for home &amp; business</li>
-        <li><b>Amendment 83:</b> Constitutional right to hunt &amp; fish</li>
-        <li><b>Amendment 84:</b> Requires voter ID on mail ballots</li>
-        <li><b>Amendment 85:</b> Requires clear, plain-language ballot titles &amp; summaries</li>
-        <li><b>Amendment 86:</b> Limits off-cycle congressional redistricting</li>
-        <li><b>Proposition 132:</b> Increases penalties for fentanyl crimes</li>
-        <li><b>Proposition 133:</b> Life sentences for human trafficking of a minor</li>
-        <li><b>Proposition 134:</b> School &amp; college sports teams based on biological sex</li>
-        <li><b>Proposition 135:</b> Prohibits surgery on a minor to alter biological sex</li>
-        <li><b>Proposition 136:</b> Caps Colorado's state income tax rate at 4.4%</li>
+        <li><b>Amendment 81:</b> Police notify federal immigration authorities about certain criminal suspects <span class="call">Failed</span></li>
+        <li><b>Amendment 82:</b> Constitutional right to buy and sell natural gas for home &amp; business <span class="call">Failed</span></li>
+        <li><b>Amendment 83:</b> Constitutional right to hunt &amp; fish <span class="call">Failed</span></li>
+        <li><b>Amendment 84:</b> Requires voter ID on mail ballots <span class="call">Failed</span></li>
+        <li><b>Amendment 85:</b> Requires clear, plain-language ballot titles &amp; summaries <span class="call">Failed</span></li>
+        <li><b>Amendment 86:</b> Limits off-cycle congressional redistricting <span class="call">Failed</span></li>
+        <li><b>Proposition 132:</b> Increases penalties for fentanyl crimes <span class="call">Passed</span></li>
+        <li><b>Proposition 133:</b> Life sentences for human trafficking of a minor <span class="call">Passed</span></li>
+        <li><b>Proposition 134:</b> School &amp; college sports teams based on biological sex <span class="call">Passed</span></li>
+        <li><b>Proposition 135:</b> Prohibits surgery on a minor to alter biological sex <span class="call">Passed</span></li>
+        <li><b>Proposition 136:</b> Caps Colorado's state income tax rate at 4.4% <span class="call">Failed</span></li>
       </ul>
 
       <h2 class="bar bar--red">Vote No</h2>
       <ul class="list measures no">
-        <li><b>Amendment 87:</b> Replaces Colorado's flat 4.4% income tax with graduated rates from 3.7% to 8.4%</li>
-        <li><b>Proposition NN:</b> Lets the state keep money that would otherwise come back to you as TABOR refunds</li>
-        <li><b>Proposition 137:</b> Moves sporting-goods sales tax revenue outside TABOR, shrinking refunds</li>
+        <li><b>Amendment 87:</b> Replaces Colorado's flat 4.4% income tax with graduated rates from 3.7% to 8.4% <span class="call">Passed</span></li>
+        <li><b>Proposition NN:</b> Lets the state keep money that would otherwise come back to you as TABOR refunds <span class="call">Passed</span></li>
+        <li><b>Proposition 137:</b> Moves sporting-goods sales tax revenue outside TABOR, shrinking refunds <span class="call">Passed</span></li>
       </ul>
 
       <p class="sub">On every Broomfield ballot</p>
