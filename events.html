@@ -4,14 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Events · Broomfield County Republicans</title>
-  <meta name="description" content="Every Broomfield County Republicans event: monthly meetings, Range Night, socials and community gatherings." />
+  <meta name="description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. RSVP here. Plus every BCR event: monthly meetings, Range Night and socials." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Events · Broomfield County Republicans" />
-  <meta property="og:description" content="Every Broomfield County Republicans event: monthly meetings, Range Night, socials and community gatherings." />
+  <meta property="og:description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. RSVP here. Plus every BCR event: monthly meetings, Range Night and socials." />
   <meta property="og:image" content="https://broomfieldrepublicans.org/assets/img/logo.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Events · Broomfield County Republicans" />
-  <meta name="twitter:description" content="Every Broomfield County Republicans event: monthly meetings, Range Night, socials and community gatherings." />
+  <meta name="twitter:description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. RSVP here. Plus every BCR event: monthly meetings, Range Night and socials." />
   <link rel="icon" href="assets/img/favicon.ico" />
   <link rel="stylesheet" href="assets/styles.css" />
 <script src="/assets/js/analytics.js?v=20261019" defer></script>
@@ -95,6 +95,84 @@
     <p>Our calendar pulls live from Google Calendar. Monthly meetings. Social events. Community gatherings. Every event is a chance to show up.</p>
   </div>
 </section>
+
+<!-- FEATURED: CHRISTMAS PARTY (Mon Dec 14 2026)
+     Replaces the December monthly meeting. RSVP posts to Formlite key "christmas-party" in assets/js/formlite.js.
+     REMOVE this whole block after Dec 14 2026, restore the three meta descriptions, and drop the "christmas-party" key from formlite.js. -->
+<section class="section section--black" id="christmas-party" style="border-top: 6px solid var(--red);">
+  <div class="container">
+    <style>
+      .xmas__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:start;}
+      .xmas__flier img{width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.45);}
+      .xmas__dl{display:inline-block;margin-top:10px;color:#D8D8D8;font-size:.9rem;}
+      .xmas__meta{display:grid;gap:12px;margin:20px 0;}
+      .xmas__meta .eyebrow{display:block;margin-bottom:2px;}
+      .xmas__meta div div{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.35rem;line-height:1.15;color:#fff;}
+      .xmas__game{margin:0 0 20px;padding:12px 16px;border-left:4px solid var(--red);background:rgba(255,255,255,.06);color:#fff;font-weight:700;}
+      .xmas__row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+      .xmas__form label{display:block;font-size:.82rem;font-weight:700;color:var(--navy);}
+      .xmas__form input,.xmas__form select{margin-top:6px;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:1rem;font-family:inherit;background:#fff;}
+      details.xmas-rsvp > summary{list-style:none;display:inline-flex;}details.xmas-rsvp > summary::-webkit-details-marker{display:none;}
+      details.xmas-rsvp[open] > summary{display:none;}
+      @media (max-width:900px){.xmas__grid{grid-template-columns:1fr;}}
+      @media (max-width:520px){.xmas__row{grid-template-columns:1fr;}}
+    </style>
+    <div class="xmas__grid">
+      <div class="xmas__flier">
+        <a href="assets/img/events/christmas-party-2026-12-14.jpg" target="_blank" rel="noopener">
+          <img src="assets/img/events/christmas-party-2026-12-14.jpg" alt="Broomfield County Republicans Christmas Party flier. Monday, December 14, 2026 at 6:30 PM, Broomfield Community Center, Crawford Room." loading="lazy" />
+        </a>
+        <a class="xmas__dl" href="assets/img/events/christmas-party-2026-12-14.jpg" download>Download the flier &darr;</a>
+      </div>
+      <div>
+        <span class="tag tag--red">Mon, Dec 14</span>
+        <h2 style="margin-top:10px;">Christmas Party</h2>
+        <p>Our December meeting is a holiday party this year. Come catch up with your neighbors, bring something good to share, and celebrate the season with us.</p>
+        <div class="xmas__meta">
+          <div><span class="eyebrow">When</span><div>Monday, December 14 &middot; 6:30 PM</div></div>
+          <div><span class="eyebrow">Where</span><div>Broomfield Community Center &middot; 280 Spader Way, Crawford Room</div></div>
+          <div><span class="eyebrow">Bring</span><div>An appetizer or a holiday treat. It's a potluck!</div></div>
+        </div>
+        <p class="xmas__game">Strip card bingo with prizes &middot; Donations to BCR welcome</p>
+
+        <details class="xmas-rsvp" open>
+          <summary class="btn btn--red" style="cursor:pointer; justify-content:center;">RSVP &rarr;</summary>
+          <form class="xmas__form" data-formlite="christmas-party" action="https://forms.bcrserver.org/s/ff67b5fd-ea78-4b45-802e-63570fbee434" method="POST" style="margin-top:8px; padding:22px; background:#fff; border-radius:10px; text-align:left;">
+            <input type="hidden" name="form" value="Christmas Party RSVP (Dec 14 2026)" />
+            <div class="xmas__row">
+              <label>Name
+                <input required name="name" autocomplete="name" />
+              </label>
+              <label>Email
+                <input required type="email" name="email" autocomplete="email" />
+              </label>
+            </div>
+            <div class="xmas__row" style="margin-top:12px;">
+              <label>How many in your group?
+                <input required type="number" name="guests" min="1" max="20" value="1" />
+              </label>
+              <label>What are you bringing?
+                <select required name="dish_type">
+                  <option value="">Choose one</option>
+                  <option>Appetizer</option>
+                  <option>Holiday treat or dessert</option>
+                  <option>Something else</option>
+                  <option>Not sure yet</option>
+                </select>
+              </label>
+            </div>
+            <label style="margin-top:12px;">Tell us the dish (optional)
+              <input name="dish" placeholder="Spinach dip, sugar cookies, etc." />
+            </label>
+            <button class="btn btn--red btn--lg" type="submit" style="margin-top:16px; width:100%; justify-content:center;">Count Me In &rarr;</button>
+            <p class="muted" style="font-size:.82rem; margin:10px 0 0;">Goes to the Chair so we can plan food and seating. We never share your information.</p>
+          </form>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- END FEATURED: CHRISTMAS PARTY -->
 
 <!-- Got an event idea? CTA -->
 <section class="section section--black" style="padding: 18px 0; border-top: 3px solid var(--red);">
@@ -325,6 +403,6 @@
 </footer>
 
 <script src="assets/script.js?v=20261103"></script>
-<script src="assets/js/formlite.js?v=20261104a" defer></script>
+<script src="assets/js/formlite.js?v=20261123a" defer></script>
 </body>
 </html>
