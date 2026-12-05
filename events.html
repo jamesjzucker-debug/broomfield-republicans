@@ -4,14 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Events · Broomfield County Republicans</title>
-  <meta name="description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. RSVP here. Plus every BCR event: monthly meetings, Range Night and socials." />
+  <meta name="description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. Plus every BCR event: monthly meetings, Range Night and socials." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Events · Broomfield County Republicans" />
-  <meta property="og:description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. RSVP here. Plus every BCR event: monthly meetings, Range Night and socials." />
+  <meta property="og:description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. Plus every BCR event: monthly meetings, Range Night and socials." />
   <meta property="og:image" content="https://broomfieldrepublicans.org/assets/img/logo.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Events · Broomfield County Republicans" />
-  <meta name="twitter:description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. RSVP here. Plus every BCR event: monthly meetings, Range Night and socials." />
+  <meta name="twitter:description" content="Christmas Party, Mon Dec 14, 6:30 PM at the Broomfield Community Center. Potluck and strip card bingo. Plus every BCR event: monthly meetings, Range Night and socials." />
   <link rel="icon" href="assets/img/favicon.ico" />
   <link rel="stylesheet" href="assets/styles.css" />
 <script src="/assets/js/analytics.js?v=20261019" defer></script>
@@ -97,8 +97,8 @@
 </section>
 
 <!-- FEATURED: CHRISTMAS PARTY (Mon Dec 14 2026)
-     Replaces the December monthly meeting. RSVP posts to Formlite key "christmas-party" in assets/js/formlite.js.
-     REMOVE this whole block after Dec 14 2026, restore the three meta descriptions, and drop the "christmas-party" key from formlite.js. -->
+     Replaces the December monthly meeting.
+     REMOVE this whole block after Dec 14 2026 and restore the three meta descriptions. -->
 <section class="section section--black" id="christmas-party" style="border-top: 6px solid var(--red);">
   <div class="container">
     <style>
@@ -109,20 +109,14 @@
       .xmas__meta .eyebrow{display:block;margin-bottom:2px;}
       .xmas__meta div div{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.35rem;line-height:1.15;color:#fff;}
       .xmas__game{margin:0 0 20px;padding:12px 16px;border-left:4px solid var(--red);background:rgba(255,255,255,.06);color:#fff;font-weight:700;}
-      .xmas__row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-      .xmas__form label{display:block;font-size:.82rem;font-weight:700;color:var(--navy);}
-      .xmas__form input,.xmas__form select{margin-top:6px;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:1rem;font-family:inherit;background:#fff;}
-      details.xmas-rsvp > summary{list-style:none;display:inline-flex;}details.xmas-rsvp > summary::-webkit-details-marker{display:none;}
-      details.xmas-rsvp[open] > summary{display:none;}
       @media (max-width:900px){.xmas__grid{grid-template-columns:1fr;}}
-      @media (max-width:520px){.xmas__row{grid-template-columns:1fr;}}
     </style>
     <div class="xmas__grid">
       <div class="xmas__flier">
-        <a href="assets/img/events/christmas-party-2026-12-14.jpg" target="_blank" rel="noopener">
-          <img src="assets/img/events/christmas-party-2026-12-14.jpg" alt="Broomfield County Republicans Christmas Party flier. Monday, December 14, 2026 at 6:30 PM, Broomfield Community Center, Crawford Room." loading="lazy" />
+        <a href="assets/img/events/christmas-party-2026-12-14.jpg?v=20261130b" target="_blank" rel="noopener">
+          <img src="assets/img/events/christmas-party-2026-12-14.jpg?v=20261130b" alt="Broomfield County Republicans Christmas Party flier. Monday, December 14, 2026 at 6:30 PM, Broomfield Community Center, Crawford Room." loading="lazy" />
         </a>
-        <a class="xmas__dl" href="assets/img/events/christmas-party-2026-12-14.jpg" download>Download the flier &darr;</a>
+        <a class="xmas__dl" href="assets/img/events/christmas-party-2026-12-14.jpg?v=20261130b" download>Download the flier &darr;</a>
       </div>
       <div>
         <span class="tag tag--red">Mon, Dec 14</span>
@@ -135,44 +129,47 @@
         </div>
         <p class="xmas__game">Strip card bingo with prizes &middot; Donations to BCR welcome</p>
 
-        <details class="xmas-rsvp" open>
-          <summary class="btn btn--red" style="cursor:pointer; justify-content:center;">RSVP &rarr;</summary>
-          <form class="xmas__form" data-formlite="christmas-party" action="https://forms.bcrserver.org/s/ff67b5fd-ea78-4b45-802e-63570fbee434" method="POST" style="margin-top:8px; padding:22px; background:#fff; border-radius:10px; text-align:left;">
-            <input type="hidden" name="form" value="Christmas Party RSVP (Dec 14 2026)" />
-            <div class="xmas__row">
-              <label>Name
-                <input required name="name" autocomplete="name" />
-              </label>
-              <label>Email
-                <input required type="email" name="email" autocomplete="email" />
-              </label>
-            </div>
-            <div class="xmas__row" style="margin-top:12px;">
-              <label>How many in your group?
-                <input required type="number" name="guests" min="1" max="20" value="1" />
-              </label>
-              <label>What are you bringing?
-                <select required name="dish_type">
-                  <option value="">Choose one</option>
-                  <option>Appetizer</option>
-                  <option>Holiday treat or dessert</option>
-                  <option>Something else</option>
-                  <option>Not sure yet</option>
-                </select>
-              </label>
-            </div>
-            <label style="margin-top:12px;">Tell us the dish (optional)
-              <input name="dish" placeholder="Spinach dip, sugar cookies, etc." />
-            </label>
-            <button class="btn btn--red btn--lg" type="submit" style="margin-top:16px; width:100%; justify-content:center;">Count Me In &rarr;</button>
-            <p class="muted" style="font-size:.82rem; margin:10px 0 0;">Goes to the Chair so we can plan food and seating. We never share your information.</p>
-          </form>
-        </details>
       </div>
     </div>
   </div>
 </section>
 <!-- END FEATURED: CHRISTMAS PARTY -->
+
+<!-- FEATURED: LINCOLN CLUB OF COLORADO CHRISTMAS PARTY (Wed Dec 9 2026)
+     Outside event, hosted by the Lincoln Club of Colorado (sent over by Heather, Dec 3 2026). RSVPs go to the Lincoln Club's own Anedot page, not a BCR form.
+     REMOVE this whole block after Dec 9 2026. -->
+<section class="section section--soft" id="lincoln-club-christmas" style="padding: 40px 0; border-top: 3px solid var(--navy);">
+  <div class="container">
+    <style>
+      .lcc__grid{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:28px;align-items:start;max-width:980px;}
+      .lcc__flier img{width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.18);}
+      .lcc__meta{display:grid;gap:8px;margin:14px 0;}
+      .lcc__meta .eyebrow{display:block;margin-bottom:2px;}
+      .lcc__meta div div{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.1rem;line-height:1.15;color:var(--ink);}
+      @media (max-width:700px){.lcc__grid{grid-template-columns:1fr;}.lcc__flier{max-width:260px;}}
+    </style>
+    <div class="lcc__grid">
+      <div class="lcc__flier">
+        <img src="assets/img/events/lincoln-club-christmas-2026-12-09.png" alt="Lincoln Club of Colorado Christmas Party flier. Wednesday, December 9, Brittany Hill, 9350 Grant Street, Thornton." loading="lazy" />
+      </div>
+      <div>
+        <span class="eyebrow" style="display:block;">Also in December &middot; Wed, Dec 9</span>
+        <h3 style="margin-top:6px;">Lincoln Club of Colorado Christmas Party</h3>
+        <p style="font-size:.95rem;">Our friends at the Lincoln Club of Colorado are closing out the year with their annual Christmas party, with dinner and views of Denver and the Front Range from Brittany Hill. Special guests are Colorado Senate Minority Leader Lisa Frizell and author Frank P. Prager, speaking on his new book about Lincoln and leadership.</p>
+        <div class="lcc__meta">
+          <div><span class="eyebrow">When</span><div>Wednesday, December 9 &middot; Doors 5:30 PM &middot; Dinner 6:30 PM</div></div>
+          <div><span class="eyebrow">Where</span><div>Brittany Hill &middot; 9350 Grant Street, Thornton</div></div>
+          <div><span class="eyebrow">Attire</span><div>Business casual or festive holiday</div></div>
+          <div><span class="eyebrow">Tickets</span><div>$75 individual &middot; $140 couple &middot; $50 Young &amp; College Republicans (30 and under)</div></div>
+        </div>
+        <p style="margin:0 0 12px; font-size:.95rem;"><strong>RSVPs are due Saturday, December 5.</strong> Seats are limited.</p>
+        <a class="btn btn--ghost" href="https://secure.anedot.com/lincolnclubofcolorado/lincolnclubchristmas" target="_blank" rel="noopener">RSVP with the Lincoln Club &rarr;</a>
+        <p class="muted" style="font-size:.85rem; margin:12px 0 0;">Hosted by the Lincoln Club of Colorado. RSVPs and payment are handled on their site.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- END FEATURED: LINCOLN CLUB CHRISTMAS PARTY -->
 
 <!-- Got an event idea? CTA -->
 <section class="section section--black" style="padding: 18px 0; border-top: 3px solid var(--red);">
@@ -254,7 +251,7 @@
           <div style="font-family: 'Bebas Neue', Impact, sans-serif; font-size: 1.6rem; line-height: 1; color: var(--ink);">Christmas Party</div>
           <p style="margin: 10px 0 0; font-size: .92rem;">Our December meeting is a holiday party this year. Potluck, so bring an appetizer or a holiday treat, plus strip card bingo with prizes. We're in the Crawford Room at the Community Center.</p>
           <div style="margin-top: 10px; font-family: 'Inter', sans-serif; font-weight: 800; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase;">
-            <a href="#christmas-party">RSVP for the Christmas Party &rarr;</a>
+            <a href="#christmas-party">See the Christmas Party details &rarr;</a>
           </div>
         </div>
         <div class="btn-row">
