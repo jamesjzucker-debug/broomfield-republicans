@@ -703,6 +703,12 @@ p {
 }
 .footer__bottom p { margin: 0; color: #666; }
 
+/* ------------- Musterhouse credit (footer, every page) ------------- */
+.footer__musterhouse { flex-basis: 100%; order: 3; }
+.footer__musterhouse a { display: inline-flex; align-items: center; gap: 8px; color: #888; text-decoration: none; }
+.footer__musterhouse a:hover { color: #fff; }
+.footer__musterhouse img { width: 18px; height: 18px; display: block; }
+
 /* ------------- Red Book (voter guide) race cards ------------- */
 .race-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-top: 32px; }
 @media (max-width: 800px) { .race-grid { grid-template-columns: 1fr; gap: 24px; } }
